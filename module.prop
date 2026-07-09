@@ -1,0 +1,6 @@
+id=force-fsg-nav-bar
+name=Force FSG Nav Bar
+version=1.0.0
+versionCode=1
+author=Codex
+description=Persists force_fsg_nav_bar=1 after boot. No system files, no SystemUI kill.
